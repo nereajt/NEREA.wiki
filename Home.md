@@ -27,6 +27,9 @@ NEREA is freely available for academic and non-commercial research use under the
 
 ### REAVER Dataset Images Examples with NEREA segmentation mask and skeleton overlay
 
+[Link to REAVER Dataset](https://zenodo.org/records/3340165)
+[text](url)
+
 Heart                      | Liver                    | Retina
 :-------------------------:|:-------------------------:|:-------------------------:
 ![heart 6](https://github.com/user-attachments/assets/eaa5febd-8b17-4d71-a593-b4d25b6b4fd7)  |  ![liver 60 1](https://github.com/user-attachments/assets/08d7515f-3098-48ac-877d-689b8b15b48b) | ![retina 20 1](https://github.com/user-attachments/assets/ab39361b-46bc-4198-a16b-8bf9e105c088)
@@ -40,6 +43,8 @@ Parameters used in NEREA for REAVER dataset images
 <img width="543" height="1017" alt="Settings for REAVER" src="https://github.com/user-attachments/assets/81354500-42eb-45a5-9aba-5d1ff7d56c9b" />
 
 ### AngioCells Dataset Images Examples with NEREA skeleton overlay
+
+[Link to AngioCells Dataset](http://vessels.ispras.ru/)
 
 Good                       | Dark                      
 :-------------------------:|:-------------------------:
