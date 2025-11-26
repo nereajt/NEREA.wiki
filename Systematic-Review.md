@@ -66,16 +66,16 @@ This systematic review acknowledges potential **limitations**, including the pos
 | Wimasis | Web application | Proprietary software/ Paid license | Quantification of Tube Formation images | N/A | No | No | Not freely available |
 | Angiosys | Desktop application | Proprietary software/ Paid license | Quantitate images of angiogenesis tubules | N/A | No | No | Not freely available |
 
-# References
+## References
 
-1. Page, M. J. et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ 372, n71 (2021).
+1. Page, M. J. et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. *BMJ* **372**, n71 (2021).
 2. PubMed. PubMed https://pubmed.ncbi.nlm.nih.gov/.
-3. Carpentier, G. et al. Angiogenesis Analyzer for ImageJ — A comparative morphometric analysis of “Endothelial Tube Formation Assay” and “Fibrin Bead Assay”. Sci Rep 10, 11568 (2020).
-4. Corliss, B. A. et al. REAVER: A program for improved analysis of high‐resolution vascular network images. Microcirculation 27, e12618 (2020).
-5. McGarry, S. D. et al. Vessel Metrics: A software tool for automated analysis of vascular structure in confocal imaging. Microvasc Res 151, 104610 (2024).
-6. Montoya-Zegarra, J. A. et al. AutoTube: a novel software for the automated morphometric analysis of vascular networks in tissues. Angiogenesis 22, 223–236 (2019).
-7. Niemisto, A., Dunmire, V., Yli-Harja, O., Zhang, W. & Shmulevich, I. Robust quantification of in vitro angiogenesis through image analysis. IEEE Transactions on Medical Imaging 24, 549–553 (2005).
-8. Seaman, M. E., Peirce, S. M. & Kelly, K. Rapid analysis of vessel elements (RAVE): a tool for studying physiologic, pathologic and tumor angiogenesis. PLoS One 6, e20807 (2011).
-9. Zudaire, E., Gambardella, L., Kurcz, C. & Vermeren, S. A Computational Tool for Quantitative Analysis of Vascular Networks. PLOS ONE 6, e27385 (2011).
-10. Callewaert, B., Gsell, W., Himmelreich, U. & Jones, E. A. V. Q-VAT: Quantitative Vascular Analysis Tool. Front. Cardiovasc. Med. 10, (2023).
-11. Brown, R. M., Meah, C. J., Heath, V. L., Styles, I. B. & Bicknell, R. Tube-Forming Assays. Methods Mol Biol 1430, 149–157 (2016).
+3. Carpentier, G. et al. Angiogenesis Analyzer for ImageJ — A comparative morphometric analysis of "Endothelial Tube Formation Assay" and "Fibrin Bead Assay". *Sci Rep* **10**, 11568 (2020).
+4. Corliss, B. A. et al. REAVER: A program for improved analysis of high‐resolution vascular network images. *Microcirculation* **27**, e12618 (2020).
+5. McGarry, S. D. et al. Vessel Metrics: A software tool for automated analysis of vascular structure in confocal imaging. *Microvasc Res* **151**, 104610 (2024).
+6. Montoya-Zegarra, J. A. et al. AutoTube: a novel software for the automated morphometric analysis of vascular networks in tissues. *Angiogenesis* **22**, 223–236 (2019).
+7. Niemisto, A., Dunmire, V., Yli-Harja, O., Zhang, W. & Shmulevich, I. Robust quantification of in vitro angiogenesis through image analysis. *IEEE Transactions on Medical Imaging* **24**, 549–553 (2005).
+8. Seaman, M. E., Peirce, S. M. & Kelly, K. Rapid analysis of vessel elements (RAVE): a tool for studying physiologic, pathologic and tumor angiogenesis. *PLoS One* **6**, e20807 (2011).
+9. Zudaire, E., Gambardella, L., Kurcz, C. & Vermeren, S. A Computational Tool for Quantitative Analysis of Vascular Networks. *PLOS ONE* **6**, e27385 (2011).
+10. Callewaert, B., Gsell, W., Himmelreich, U. & Jones, E. A. V. Q-VAT: Quantitative Vascular Analysis Tool. *Front. Cardiovasc. Med.* **10**, (2023).
+11. Brown, R. M., Meah, C. J., Heath, V. L., Styles, I. B. & Bicknell, R. Tube-Forming Assays. *Methods Mol Biol* **1430**, 149–157 (2016).
