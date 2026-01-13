@@ -8,6 +8,7 @@ NEREA is freely available for academic and non-commercial research use under the
  - [Processing Your Images](https://github.com/nereajt/NEREA/wiki/Processing-Multiple-Files)
  - [Interpreting the Results](https://github.com/nereajt/NEREA/wiki/Interpreting-the-Results)
  - [Systematic Review](https://github.com/nereajt/NEREA/wiki/Systematic-Review)
+ - [Supplementary material](https://github.com/nereajt/NEREA/wiki/Supplementary-material)
  - [Attribution](https://github.com/nereajt/NEREA/wiki/Attribution)
 
 ### NEREA GUI
