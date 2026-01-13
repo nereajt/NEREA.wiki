@@ -196,3 +196,39 @@
 | Number of Branches | 0.71 | 0.59 |
 
 **ICC Interpretation:** <0.50 (Poor), 0.50–0.75 (Moderate), 0.75–0.90 (Good), >0.90 (Excellent)
+
+# Reasons why software was discarded for AngioCells dataset analysis
+
+We attempted to run AutoTube, REAVER, and Vessel Metrics on the AngioCells dataset for direct comparison, but encountered fundamental incompatibilities that precluded meaningful quantitative performance metrics. Instead, we provide qualitative evidence of these failures to highlight NEREA's unique strength in cross-modality versatility.
+* **REAVER**: We tested REAVER on a random selection of AngioCells images (one from each quality category: Good, Defective, Different, Dark). Despite extensive parameter tuning, the software consistently failed to generate acceptable vascular skeletons. As shown below, REAVER mis-segmented phase-contrast structures, often detecting background areas as vasculature and failing to adapt to variable illumination.
+* **Vessel Metrics**: The software showed internal processing errors (shown below) and could not complete analysis on the AngioCells images, preventing any skeleton generation.
+* **AutoTube**: Even though their paper shows the analysis of tube formation, fluorescent microscopy pictures from lymphatic microvascular endothelial cells, we tested the AngioCells dataset and found fundamental incompatibilities. We used the recommended parameters in their paper for tube formation images. The software consistently misidentified cell clusters (which have similar intensity to the background) as vascular structures, as shown below. We tried tuning the parameters to improve segmentation, but the software still failed to complete skeletonization after running for over 12 hours (shown below). While AutoTube provides a manual correction tool to address such errors, this user intervention fundamentally undermines its utility for high-throughput, automated analysis, a core design goal of NEREA.
+
+The key insight from these attempts is that these established tools are specialized for specific imaging modalities (e.g., in vivo tissue sections for REAVER/Vessel Metrics, fluorescent in vitro assays for AutoTube). They were neither designed nor validated for the variable-quality phase-contrast images in the AngioCells dataset. Generating quantitative performance metrics requires that a tool first produce a biologically plausible skeleton for comparison to manual annotation. Since these tools failed at this fundamental prerequisite, traditional agreement statistics are not applicable.
+This modality-specific limitation is precisely the gap NEREA fills. Our validation demonstrates that the NEREA platform successfully analyzes both the in vivo images, for which these tools excel, and the challenging in vitro phase-contrast images that they cannot process. This cross-modality robustness, validated by our comprehensive ICC and Bland-Altman analyses where applicable, represents a core advance in our work.
+
+## REAVER Figures
+
+### Dark 
+<img width="940" height="503" alt="image" src="https://github.com/user-attachments/assets/6845877a-3f66-46e6-99a8-d4d5923d5994" />
+
+### Defective 
+<img width="940" height="504" alt="image" src="https://github.com/user-attachments/assets/124459d6-7fe3-4991-86f7-9c0886548a1c" />
+
+### Different 
+<img width="940" height="504" alt="image" src="https://github.com/user-attachments/assets/8e4b4bb6-7465-4869-b300-5daffaefb07d" />
+
+### Good 
+<img width="940" height="504" alt="image" src="https://github.com/user-attachments/assets/c73a57a7-ffa0-4bdd-b76a-b45bfc431c59" />
+
+## AUTOTUBE Figures
+
+### Original paper authors optimized parameters for tube formation
+<img width="940" height="505" alt="image" src="https://github.com/user-attachments/assets/0d33c9da-21ad-4fe8-8153-64fd6f391842" />
+
+### Adjusted parameters – incomplete skeletonization
+ <img width="940" height="505" alt="image" src="https://github.com/user-attachments/assets/4e93d026-c2d4-4b7f-a3d9-403a4bf876ee" />
+
+## Vessel metrics error
+<img width="940" height="361" alt="image" src="https://github.com/user-attachments/assets/8cc82961-0075-4373-b98a-211d99834c38" />
+
