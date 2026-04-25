@@ -1,6 +1,6 @@
 ## NEREA: A Versatile Computer Vision-Based Software for Analyzing Angiogenesis and Beyond
 
-NEREA is freely available for academic and non-commercial research use under the condition that any work (publications, presentations, or software) using this tool must cite this paper.
+NEREA is freely available for academic and non-commercial research use under the condition that any work (publications, presentations, or software) using this tool must cite this paper ([see Attribution](https://github.com/nereajt/NEREA/wiki/Attribution)).
 
 ### Index
  - [Download and Install](https://github.com/nereajt/NEREA/wiki/Download-and-Install)
